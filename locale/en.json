@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH mobile install",
+    "description": "Add DSH to your phone’s home screen. Settings shows an install button or instructions for your browser. Android’s native install prompt requires HTTPS."
+  }
+}
