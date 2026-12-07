@@ -89,10 +89,13 @@ window.__ModuleLoader__.load({
       };
     }
 
+    // Same typography as the native General rows (FontSizeRow / DesktopChannelRow): a 14/22
+    // title, a 12/18 label-tertiary description, and the user's font family via the theme's
+    // --dsw-font-* tokens; the button inherits it like every native settings control.
     const styles = {
-      row: { padding: '16px 0', overflowWrap: 'anywhere', color: 'var(--dsw-alias-label-primary)' },
-      title: { fontSize: 14, fontWeight: 600, margin: 0 },
-      description: { color: 'var(--dsw-alias-label-secondary)', fontSize: 14, lineHeight: '22px', margin: '4px 0 0' },
+      row: { padding: '16px 0', overflowWrap: 'anywhere', color: 'var(--dsw-alias-label-primary)', font: 'var(--dsw-font-s-14)' },
+      title: { font: 'var(--dsw-font-s-14)', margin: 0 },
+      description: { color: 'var(--dsw-alias-label-tertiary)', font: 'var(--dsw-font-xxs-12)', margin: '4px 0 0' },
       button: { minHeight: 44, marginTop: 8, padding: '0 14px', border: '1px solid currentColor', borderRadius: 8, color: 'inherit', background: 'transparent', font: 'inherit', cursor: 'pointer' },
     };
     function InstallRow({ t, useInstallState, install }) {

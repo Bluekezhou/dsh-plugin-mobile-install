@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-mobile-install",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "private": true,
   "description": "Install the DSH web interface on a phone’s home screen.",

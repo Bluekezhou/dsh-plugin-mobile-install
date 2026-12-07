@@ -68,3 +68,9 @@ test('reacts to display mode and appinstalled racing a pending prompt; disposes 
   fresh.window.dispatchEvent(new Event('appinstalled')); fresh.mq.matches = true; fresh.mq.dispatchEvent(new Event('change'));
   assert.equal(fresh.state().mode, 'generic');
 });
+test('general row typography matches the native settings rows: 14/22 title, 12/18 tertiary description, inherited family', () => {
+  assert.match(source, /row:\s*\{[^}]*font:\s*'var\(--dsw-font-s-14\)'/);
+  assert.match(source, /title:\s*\{\s*font:\s*'var\(--dsw-font-s-14\)'/);
+  assert.match(source, /description:\s*\{[^}]*font:\s*'var\(--dsw-font-xxs-12\)'/);
+  assert.doesNotMatch(source, /fontSize|fontWeight|lineHeight|sans-serif|monospace/);
+});
