@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "DSH 手机安装",
+    "title": "手机安装",
     "description": "将 DSH 网页添加到手机主屏幕。设置页会根据设备和浏览器提供安装按钮或操作步骤；Android 的原生安装提示需要 HTTPS。"
   }
 }
