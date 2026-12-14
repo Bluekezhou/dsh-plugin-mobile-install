@@ -4,7 +4,7 @@
   "type": "module",
   "private": true,
   "description": "Install the DSH web interface on a phone’s home screen.",
-  "engines": { "dsh": "0.2.2-rc.5" },
+  "engines": { "dsh": "0.3.0-rc.1" },
   "scripts": { "test": "node --test", "check": "node --check index.js && node --check client.js && npm test" },
   "exports": { ".": "./index.js", "./client": "./client.js", "./locale/*.json": "./locale/*.json", "./icon": "./icon.svg" },
   "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md"],
